@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(where npm:*)",
+      "Bash(where node:*)",
+      "Bash(echo \"PATH: $PATH\")"
+    ]
+  }
+}
